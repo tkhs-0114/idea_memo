@@ -1,8 +1,6 @@
-# Obsidian の端末ごとの画面状態（同期すると競合しやすい）
-.obsidian/workspace.json
-.obsidian/workspace-mobile.json
-.obsidian/workspaces.json
-.obsidian/cache
+# Obsidian の設定・プラグイン・画面状態は端末ごとに管理する
+# （公開リポジトリなので、プラグイン設定などが外に出ないよう丸ごと除外）
+.obsidian/
 .trash/
 
 # OS
